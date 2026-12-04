@@ -1,0 +1,14 @@
+# Local credentials and database exports
+/config/database.php
+/database.sql
+/.env
+/.env.*
+!/.env.example
+
+# Local runtime and dependency artifacts
+*.log
+/php_error_log
+/vendor/
+/node_modules/
+/.phpunit.cache/
+/tmp/
